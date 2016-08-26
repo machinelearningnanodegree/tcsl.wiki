@@ -1,5 +1,17 @@
 Welcome to the tcsl wiki!
 
+# Wrangling Data
+
+Use this `make` command to create the numpy pickle objects using the built-in data wrangler:
+
+    `make wrangle_data`
+
+# Run the Comparison
+
+Use this `make` command to create run the comparison app:
+
+    `make all_classifiers`
+
 # Debugging
 
 Debugging in docker can be a bit tricky. To make it easier, we will use `ipdb`, the interactive ipython debugger. 
